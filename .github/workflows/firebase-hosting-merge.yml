@@ -17,4 +17,4 @@ jobs:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_CLONE_20F23 }}
           channelId: live
-          projectId: clone-20f23
+          projectId: adeoyekolawole
