@@ -16,7 +16,7 @@ export function Projects() {
               href="#contact"
               className="inline-flex items-center border-b-2 border-accent pb-1.5 text-sm font-bold uppercase tracking-wider transition-colors hover:text-accent"
             >
-              Contact Me
+              Contact 
             </a>
           }
         />
