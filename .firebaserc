@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "clone-20f23"
-  }
+  },
+  "targets": {
+    "clone-20f23": {
+      "hosting": {
+        "portfolio": [
+          "adeoyekolawole"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }
