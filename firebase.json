@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "target": "production",
+    "target": "portfolio",
     "public": "build",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "rewrites": [
